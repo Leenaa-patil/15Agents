@@ -1,0 +1,9 @@
+tavily-python
+python-dotenv
+pydantic
+httpx
+trafilatura
+langgraph
+langchain-groq
+pytest
+respx
