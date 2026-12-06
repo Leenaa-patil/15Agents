@@ -1,0 +1,80 @@
+{
+    "research_topic": "langchain vs langGraph",
+    "notes": [
+        {
+            "title": "LangChain vs. LangGraph：官方告诉你该如何选择 | AI分享圈",
+            "url": "https://www.aisharenet.com/langchain-vs-langgraph",
+            "summary": "The article compares two popular frameworks for building LLM applications—LangChain and LangGraph—by describing their core components, workflow models, and typical use‑cases. LangChain relies on linear chains or agents with predefined steps and offers higher‑level abstractions that make it easy to build simple or tool‑driven pipelines. LangGraph uses a graph‑based model with nodes, edges, conditional edges, and state, enabling non‑linear, feedback‑rich, and parallel workflows. The piece outlines differences in tool calling, memory handling, RAG support, parallelism, and error handling, and provides guidance on when to choose each framework or combine them. No empirical experiments or benchmarks are presented.",
+            "key_claims": [
+                {
+                    "claim": "LangChain is better suited for linear, tool‑based workflows, whereas LangGraph excels at complex, multi‑path, feedback‑rich AI workflows.",
+                    "supporting_evidence": "The article describes LangChain’s chain (linear) and agent models and states that \"LangChain 更适合线性和基于工具的调用\" while LangGraph’s graph model supports cycles, conditional edges, and state for complex applications."
+                },
+                {
+                    "claim": "LangChain has a lower learning curve because it provides higher‑level abstractions and pre‑defined configurations, while LangGraph requires more learning due to its lower‑level, fine‑grained design.",
+                    "supporting_evidence": "The article notes that \"LangChain 的学习曲线相对较低，因为它提供了更多的抽象封装和预定义配置\" and that \"LangGraph 允许对工作流设计进行更细粒度的定制，这意味着它的抽象程度较低，开发者需要学习更多内容才能有效使用。\""
+                },
+                {
+                    "claim": "LangGraph supports cyclical graphs, conditional edges, and explicit state management, enabling more flexible control flow and error handling than LangChain.",
+                    "supporting_evidence": "The article explains that LangGraph includes \"循环图（Cyclical Graph）\" and \"条件边允许在满足特定条件时，将信息从一个节点流向另一个节点\" and that error handling can be embedded as separate nodes, which is described as a capability not inherent to LangChain."
+                },
+                {
+                    "claim": "LangChain provides built‑in components for Retrieval‑Augmented Generation (RAG) such as document loaders, embeddings, and vector stores, whereas LangGraph requires developers to construct these steps manually as graph nodes.",
+                    "supporting_evidence": "The article states that \"LangChain 原生支持复杂的 RAG 工作流，并提供了一套成熟的工具\" and that \"LangGraph 需要开发者自行设计，并作为图结构的一部分实现\" RAG components."
+                },
+                {
+                    "claim": "Both frameworks can be used together to combine LangChain’s ready‑made abstractions with LangGraph’s flexible graph orchestration.",
+                    "supporting_evidence": "The article suggests that developers may \"同时使用 LangChain 和 LangGraph\" to leverage \"LangChain 现成的抽象能力\" and \"LangGraph 的非线性编排能力\"."
+                }
+            ],
+            "author_limitations": [],
+            "analyst_observations": [
+                "The article provides no empirical benchmarks, performance numbers, or quantitative comparisons between the two frameworks.",
+                "No datasets, tasks, or evaluation metrics are reported, making it impossible to assess real‑world effectiveness.",
+                "The claims are based on conceptual descriptions rather than experimental validation, limiting their evidential strength.",
+                "Potential bias toward promotional language is present, as the piece positions each framework positively without critical third‑party assessment."
+            ],
+            "evidence_quality": "unsupported",
+            "research_relevance": "The article directly addresses the research topic by outlining the functional differences, strengths, and appropriate application scenarios of LangChain and LangGraph, helping researchers decide which framework aligns with their LLM‑application needs.",
+            "study_context": "Not reported"
+        },
+        {
+            "title": "LangChain vs LangGraph: State, Cycles, and When to Use Each",
+            "url": "https://www.layer3labs.io/comparisons/langchain-vs-langgraph",
+            "summary": "The article compares LangChain and LangGraph, describing LangChain as a composition library for linear chains of model calls and integrations, and LangGraph as a stateful graph runtime that enables loops, retries, checkpointing, and human‑in‑the‑loop workflows. It outlines feature differences, typical use‑cases, licensing, learning curves, and notes that many production teams combine both frameworks.",
+            "key_claims": [
+                {
+                    "claim": "LangChain provides model wrappers, prompt templates, and over 600 integrations for mostly linear chaining.",
+                    "supporting_evidence": "The article lists these capabilities in its description and feature table but does not present empirical data or benchmarks."
+                },
+                {
+                    "claim": "LangGraph offers a stateful graph runtime with a typed state schema, enabling loops, retries, and human‑in‑the‑loop execution.",
+                    "supporting_evidence": "The article explains LangGraph’s architecture and includes a table highlighting state handling and cyclic execution, without quantitative evidence."
+                },
+                {
+                    "claim": "Most production teams use both LangChain (for plumbing) and LangGraph (for loop control).",
+                    "supporting_evidence": "The article asserts this usage pattern but provides no survey results or usage statistics."
+                },
+                {
+                    "claim": "LangChain has a lower learning curve than LangGraph.",
+                    "supporting_evidence": "The comparison table rates LangChain’s learning curve as lower; no user studies or measurements are cited."
+                },
+                {
+                    "claim": "LangGraph includes built‑in checkpointing and native interrupt support, whereas LangChain lacks built‑in checkpointing.",
+                    "supporting_evidence": "The feature table and narrative describe these differences; no performance or reliability data are offered."
+                }
+            ],
+            "author_limitations": [],
+            "analyst_observations": [
+                "The article provides no empirical evaluation, benchmarks, or performance numbers for either framework.",
+                "No datasets, tasks, or metrics are reported, making it impossible to assess practical impact.",
+                "Claims about \"most production teams\" are unsupported by surveys or usage data.",
+                "The comparison relies on descriptive statements and a feature table rather than experimental results.",
+                "Potential promotional tone, especially in highlighting advantages without balanced evidence."
+            ],
+            "evidence_quality": "unsupported",
+            "research_relevance": "The article directly addresses the research topic by outlining conceptual and functional differences between LangChain and LangGraph, helping researchers understand when each framework is appropriate for building language‑model‑driven applications.",
+            "study_context": "Not reported"
+        }
+    ]
+}
