@@ -1,0 +1,8 @@
+pypdf
+python-docx
+pandas
+openpyxl
+python-dotenv
+groq
+pydantic
+pytest
